@@ -1,0 +1,65 @@
+/* Full-page center alignment with gradient background */
+.container {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  font-family: "Arial", sans-serif;
+}
+
+/* Center card box */
+.card {
+  background: white;
+  padding: 40px 60px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+/* Count text */
+h2 {
+  font-size: 2rem;
+  color: #333;
+  margin: 20px 0;
+}
+
+/* Button container */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+/* Button style */
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Colors for each button */
+.increase {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.decrease {
+  background-color: #f44336;
+  color: white;
+}
+
+.reset {
+  background-color: #008CBA;
+  color: white;
+}
+
+/* Hover animation */
+.btn:hover {
+  transform: scale(1.1);
+  opacity: 0.9;
+}
